@@ -17,6 +17,6 @@ A personal, open-source project to build a fleet of cloud-based AI agents. Each 
 
 ## Status
 
-The first agent is being defined step by step in the [first agent journal](docs/first-agent.md). The repository also contains the [constitution](CONSTITUTION.md), [Apache 2.0 license](LICENSE), and GitHub PR/CI safeguards.
+The repository contains the [constitution](CONSTITUTION.md), [Apache 2.0 license](LICENSE), and GitHub PR/CI safeguards.
 
 **Nothing is decided and nothing is deployed.** The first agent, its architecture, the hosting provider, and the runtime are all open.
